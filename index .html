@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>2 Years with Ishani ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            margin: 0;
+        }
+
+        .page {
+            display: none;
+            padding-top: 100px;
+            height: 100vh;
+        }
+
+        #page1 {
+            display: block;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 20px;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s ease;
+        }
+
+        #yes {
+            background-color: white;
+            color: #ff4d6d;
+        }
+
+        #yes:hover {
+            transform: scale(1.1);
+        }
+
+        #no {
+            background-color: #ff4d6d;
+            color: white;
+            position: absolute;
+        }
+
+        .shayari {
+            font-size: 26px;
+            padding: 0 30px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Page 1 -->
+    <div class="page" id="page1">
+        <h1>Ishani ❤️</h1>
+        <p>2 beautiful years together… and I still choose you every day 🥺❤️</p>
+        <h2>Will you stay with me forever? 💍</h2>
+
+        <button id="yes" onclick="nextPage()">Yes, Always ❤️</button>
+        <button id="no" onmouseover="moveButton()">No 😜</button>
+    </div>
+
+    <!-- Page 2 -->
+   <div class="page" id="page2">
+    <h1>For My Ishani 💖</h1>
+
+    <img src="bubududu.gif" width="200" style="margin-bottom:20px;">
+
+    <div class="shayari">
+       
+
+        Tere Sath Guzare Har Pal Ka Hisaab Nahi Rakha,❤️ <br>
+        Bas Itna janta hun- Tere Bina Koi Khwaab Nahi Rakha..❤️ <br><br>
+
+        2 Saal Kya Hai..... Ye Toh Bas Shuruaat Hai Meri Jaan ❤️<br>
+        Zindagi Bhar Tere Naam Ka Hi Kitaab Rakha . 💍💘 <br><br>
+
+       
+
+        I Love You Forever Ishani ❤️
+    </div>
+</div>
+
+
+    <script>
+        function moveButton() {
+            var button = document.getElementById("no");
+            button.style.top = Math.random() * (window.innerHeight - 50) + "px";
+            button.style.left = Math.random() * (window.innerWidth - 100) + "px";
+        }
+
+        function nextPage() {
+            document.getElementById("page1").style.display = "none";
+            document.getElementById("page2").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
